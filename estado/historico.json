@@ -2331,7 +2331,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-27-story-umbi-v1-1-ze9J5q3OyZ6ZWOg3vSdjddeZrOMtCl.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2352,7 +2352,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-27-story-v1-1-elvoYJLinvuhGLjTQR3RL2rpW20C0O.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2374,5 +2374,94 @@
     "legenda": "",
     "status": "publicado",
     "media_id": "17920365759550699"
+  },
+  {
+    "id": "2026-11-28-comeco-do-dia-solucao",
+    "data": "2026-11-28",
+    "tema": "comeco-do-dia",
+    "etapa": "solucao",
+    "versao": 1,
+    "frase": "Parece que tudo é urgente. Na real, só faltava ver tudo junto.",
+    "post": {
+      "eyebrow": "Seu dia em uma resposta",
+      "titulo": "Parece que tudo é urgente.",
+      "destaque": "Na real, só faltava ver tudo junto.",
+      "legenda": "Quando as pendências estão espalhadas, tudo parece urgente ao mesmo tempo. Um pouco no caderno, um pouco no celular, outro tanto na cabeça.\n\nNo Umbrella CRM, você pede ao Umbi o resumo do dia e recebe tudo em uma só resposta: tarefas, agenda, retornos e atrasos.\n\nNada de abrir cinco lugares para montar o quadro. Você lê, entende o que tem pela frente e decide por onde começar.\n\nO dia continua com a mesma quantidade de coisas. A diferença é que agora você enxerga todas elas de uma vez.\n\nConheça o Umbrella CRM: link na bio.",
+      "hashtags": [
+        "#corretordeseguros",
+        "#segurodevida",
+        "#umbrellacrm",
+        "#organizacao",
+        "#produtividade"
+      ],
+      "fala": "Umbi, me passa o resumo do meu dia.",
+      "resposta": "Bom dia! Tarefas: enviar proposta para a Carla. Agenda: reunião com o Rafael às 10h. Retornos: ligar para o Marcos. Atrasos: follow-up da Juliana, desde ontem."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-28-comeco-do-dia-solucao-v1-1-BemP1NDkvXIjxsGSdNqXnp0Sphb7v2.jpg"
+    ],
+    "legenda": "Quando as pendências estão espalhadas, tudo parece urgente ao mesmo tempo. Um pouco no caderno, um pouco no celular, outro tanto na cabeça.\n\nNo Umbrella CRM, você pede ao Umbi o resumo do dia e recebe tudo em uma só resposta: tarefas, agenda, retornos e atrasos.\n\nNada de abrir cinco lugares para montar o quadro. Você lê, entende o que tem pela frente e decide por onde começar.\n\nO dia continua com a mesma quantidade de coisas. A diferença é que agora você enxerga todas elas de uma vez.\n\nConheça o Umbrella CRM: link na bio.\n\n#corretordeseguros #segurodevida #umbrellacrm #organizacao #produtividade",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-11-28-story-umbi",
+    "data": "2026-11-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Perder a chance de um contato simples com a carteira. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Na cabeça: parabéns pro cliente às 8h. Na prática: lembrou três dias depois, pelo story.",
+    "post": {
+      "frase": "Na cabeça: parabéns pro cliente às 8h. Na prática: lembrou três dias depois, pelo story.",
+      "detalhe": "Pergunta pra mim quem faz aniversário que eu te passo a lista. O bolo continua sendo contigo.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-28-story-umbi-v1-1-69OlkzRTp60VruUidaZUIgYFWvrG7I.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-11-28-story",
+    "data": "2026-11-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Registrar o que foi combinado logo depois da reunião. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Mania de pós-reunião: jurar que a memória segura o combinado até chegar no carro.",
+    "post": {
+      "frase": "Mania de pós-reunião: jurar que a memória segura o combinado até chegar no carro.",
+      "detalhe": "E ela segura firme... até o primeiro semáforo. Daí em diante vira 'era terça ou quinta?'",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-28-story-v1-1-DgpEFpCZcJ5ePDmduBdw5VZrY4rHGR.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-11-28-story",
+    "data": "2026-11-28",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Sistema pronto que obriga a empresa a mudar o próprio processo. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Na compra, o sistema ia se adaptar à empresa. No dia a dia, foi o contrário.",
+    "post": {
+      "frase": "Na compra, o sistema ia se adaptar à empresa. No dia a dia, foi o contrário.",
+      "detalhe": "Por isso, no sob medida, a Leme Hub começa pelo seu processo, e não por um modelo pronto."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-11-28-story-v1-1-42UZK6ZaFwIdcqx4PRmufh1g41fmnG.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
   }
 ]
