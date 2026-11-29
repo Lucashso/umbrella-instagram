@@ -2421,7 +2421,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-28-story-umbi-v1-1-69OlkzRTp60VruUidaZUIgYFWvrG7I.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2442,7 +2442,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-28-story-v1-1-DgpEFpCZcJ5ePDmduBdw5VZrY4rHGR.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2460,6 +2460,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-11-28-story-v1-1-42UZK6ZaFwIdcqx4PRmufh1g41fmnG.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-11-29-story-umbi",
+    "data": "2026-11-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Café, trânsito e a primeira visita do dia. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Vou admitir: já vi o café chegar na primeira visita antes do corretor. Chegou na camisa.",
+    "post": {
+      "frase": "Vou admitir: já vi o café chegar na primeira visita antes do corretor. Chegou na camisa.",
+      "detalhe": "A mancha eu não resolvo. Já o resumo do dia te mando antes do segundo gole.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-29-story-umbi-v1-1-wybcQGP0cMgkAwb6dpzL4tzqNuxNvN.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-11-29-story",
+    "data": "2026-11-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Segunda-feira e a meta do mês. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Pergunta de segunda: a meta do mês aí já içou âncora ou ainda tá de pijama no cais?",
+    "post": {
+      "frase": "Pergunta de segunda: a meta do mês aí já içou âncora ou ainda tá de pijama no cais?",
+      "detalhe": "Responde de cabeça mesmo, sem planilha. Eu fico aqui no leme torcendo pelo seu mês.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-29-story-v1-1-r7xXFcZhAflfPRJLeG3eTtVXEytTeO.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-11-29-story",
+    "data": "2026-11-29",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Cliente que pede \"só um ajustezinho\". Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Vamos admitir: \"só um ajustezinho\" é uma frase que nos faz sorrir meio de nervoso.",
+    "post": {
+      "frase": "Vamos admitir: \"só um ajustezinho\" é uma frase que nos faz sorrir meio de nervoso.",
+      "detalhe": "Por isso gostamos de mostrar as telas num protótipo antes de começar: o ajuste aparece cedo."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-11-29-story-v1-1-QqbmD9yIVjt55qDnqFgYcdnw9bjHZ8.jpg"
     ],
     "legenda": "",
     "status": "pendente"
