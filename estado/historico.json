@@ -2482,7 +2482,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-11-29-story-umbi-v1-1-wybcQGP0cMgkAwb6dpzL4tzqNuxNvN.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2503,7 +2503,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-29-story-v1-1-r7xXFcZhAflfPRJLeG3eTtVXEytTeO.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2521,6 +2521,47 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-11-29-story-v1-1-QqbmD9yIVjt55qDnqFgYcdnw9bjHZ8.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-11-30-story",
+    "data": "2026-11-30",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Clientes com parcela em atraso que ninguém acompanha de perto. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Na teoria: olhar os atrasos toda segunda. Na prática: a lista pegou poeira no porão.",
+    "post": {
+      "frase": "Na teoria: olhar os atrasos toda segunda. Na prática: a lista pegou poeira no porão.",
+      "detalhe": "Bora tirar ela de lá: seleciona o pessoal e manda tudo pro funil de uma vez, sem duplicar ninguém.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-11-30-story-v1-1-4xshuRjk5q2oNjAzfV0Z9Y1WwxQd2Q.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-11-30-story",
+    "data": "2026-11-30",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Dono que só descobre o que aconteceu no atendimento quando dá problema. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dica do dia: separe 10 minutos no fim da tarde para saber como foi o atendimento.",
+    "post": {
+      "frase": "Dica do dia: separe 10 minutos no fim da tarde para saber como foi o atendimento.",
+      "detalhe": "É bem melhor descobrir o que rolou por você mesmo do que pela reclamação do cliente."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-11-30-story-v1-1-Ty2tYNT79Ifk0q3QKChDTZtsklSMzG.jpg"
     ],
     "legenda": "",
     "status": "pendente"
