@@ -2584,7 +2584,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-02-story-umbi-v1-1-ng6p6DNmN9On1qWQDHZvtxj7iNnYJC.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2605,7 +2605,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-02-story-v1-1-qON7K9Dt7AsGKAGuuMeegNvbmVmBhB.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2623,6 +2623,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-02-story-v1-1-sL5lMQmmYCTr0BKkO8GzPcKK22dR5E.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-03-story-umbi",
+    "data": "2026-12-03",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Registrar o que foi combinado logo depois da reunião. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "'Em casa eu anoto com calma.' Spoiler: a calma nunca chegou em casa.",
+    "post": {
+      "frase": "'Em casa eu anoto com calma.' Spoiler: a calma nunca chegou em casa.",
+      "detalhe": "Me manda um áudio ainda no elevador que eu deixo a tarefa prontinha pra você confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-03-story-umbi-v1-1-aR8IbpcGJ11OLfEtfzUVMWhh72kaLY.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-03-story",
+    "data": "2026-12-03",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Áudio de cinco minutos do cliente. Formato de hoje: uma cena de um horário específico do dia.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Garfo no ar, 12h37: chega aquele áudio de cinco minutos que começa com 'rapidinho...'",
+    "post": {
+      "frase": "Garfo no ar, 12h37: chega aquele áudio de cinco minutos que começa com 'rapidinho...'",
+      "detalhe": "No minuto quatro ele finalmente chega no assunto. E o almoço já virou lanche da tarde.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-03-story-v1-1-LX1XswRDYLgz5oiCEYQTRuZd2ozyXP.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-03-story",
+    "data": "2026-12-03",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: A operação inteira presa em planilhas que só uma pessoa entende. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Toda empresa tem a planilha 'FINAL_v3_agora_vai'. E só uma pessoa sabe mexer nela.",
+    "post": {
+      "frase": "Toda empresa tem a planilha 'FINAL_v3_agora_vai'. E só uma pessoa sabe mexer nela.",
+      "detalhe": "Quando essa pessoa sai de férias, a operação inteira passa a semana torcendo para nenhuma fórmula quebrar."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-03-story-v1-1-C9ESi0jHtZGboyx9z8ri9SoGS8uiKL.jpg"
     ],
     "legenda": "",
     "status": "pendente"
