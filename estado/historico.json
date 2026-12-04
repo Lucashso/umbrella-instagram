@@ -2645,7 +2645,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-03-story-umbi-v1-1-aR8IbpcGJ11OLfEtfzUVMWhh72kaLY.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2666,7 +2666,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-03-story-v1-1-LX1XswRDYLgz5oiCEYQTRuZd2ozyXP.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2684,6 +2684,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-03-story-v1-1-C9ESi0jHtZGboyx9z8ri9SoGS8uiKL.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-04-story-umbi",
+    "data": "2026-12-04",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Segunda-feira e a meta do mês. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Segunda cedo e meta nova no quadro: você já sabe por onde começar ou vai no improviso?",
+    "post": {
+      "frase": "Segunda cedo e meta nova no quadro: você já sabe por onde começar ou vai no improviso?",
+      "detalhe": "Responde de cabeça, sem olhar a agenda. Ou olhando, se você lembrar onde deixou ela.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-04-story-umbi-v1-1-5plpISoUUFU52snBMY4lLSro5Sehuz.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-04-story",
+    "data": "2026-12-04",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Começar o dia sem saber o que é prioridade. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Abrir o WhatsApp às 8h, ver tudo piscando e girar o leme sem rumo. Quem aí nunca?",
+    "post": {
+      "frase": "Abrir o WhatsApp às 8h, ver tudo piscando e girar o leme sem rumo. Quem aí nunca?",
+      "detalhe": "Pede o resumo do dia que eu entrego tarefas, agenda, retornos e atrasos numa resposta só.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-04-story-v1-1-64srmRlHXoC8JGkkXVYbmybppepbGN.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-04-story",
+    "data": "2026-12-04",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Segunda-feira na empresa pequena. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Qual é a primeira coisa que você resolve quando abre a empresa numa segunda?",
+    "post": {
+      "frase": "Qual é a primeira coisa que você resolve quando abre a empresa numa segunda?",
+      "detalhe": "Café, agenda da semana ou aquela pendência que ficou da sexta? Responde aí de cabeça."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-04-story-v1-1-GZEDucFwiMNISuzONvcEFp8JTJ2QHQ.jpg"
     ],
     "legenda": "",
     "status": "pendente"
