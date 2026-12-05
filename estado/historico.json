@@ -2706,7 +2706,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-04-story-umbi-v1-1-5plpISoUUFU52snBMY4lLSro5Sehuz.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2727,7 +2727,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-04-story-v1-1-64srmRlHXoC8JGkkXVYbmybppepbGN.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2745,6 +2745,26 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-04-story-v1-1-GZEDucFwiMNISuzONvcEFp8JTJ2QHQ.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-05-story",
+    "data": "2026-12-05",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Correr atrás de cliente para cobrar mensalidade todo mês. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Era para a mensalidade cair no dia 10. No dia 15, você ainda manda 'oi, sumido!'",
+    "post": {
+      "frase": "Era para a mensalidade cair no dia 10. No dia 15, você ainda manda 'oi, sumido!'",
+      "detalhe": "Cobrar com jeitinho, um cliente por vez, todo santo mês, cansa mais do que parece."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-05-story-v1-1-GTc66JPIN4Z7ENNFAXrDiYtZORKPWL.jpg"
     ],
     "legenda": "",
     "status": "pendente"
