@@ -2767,6 +2767,67 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-05-story-v1-1-GTc66JPIN4Z7ENNFAXrDiYtZORKPWL.jpg"
     ],
     "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-06-story-umbi",
+    "data": "2026-12-06",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Cliente que responde \"vou ver com a esposa\". Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Sou um guarda-chuva e admito: 'vou ver com a esposa' me assusta mais que trovão.",
+    "post": {
+      "frase": "Sou um guarda-chuva e admito: 'vou ver com a esposa' me assusta mais que trovão.",
+      "detalhe": "Fico aberto esperando. Me manda um áudio que eu preparo a tarefa do retorno pra você confirmar.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-06-story-umbi-v1-1-3Kbty3fOYPjpr2GF5ZRdlNQEXN1YVJ.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-06-story",
+    "data": "2026-12-06",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Digitar à mão os dados de apólice no sistema. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Desafio rápido: quantas vezes você já digitou o mesmo número de apólice só nesta semana?",
+    "post": {
+      "frase": "Desafio rápido: quantas vezes você já digitou o mesmo número de apólice só nesta semana?",
+      "detalhe": "Vale chute. Aposto que o seu dedo lembra melhor que você, de tanto conferir dígito por dígito.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-06-story-v1-1-nio4zA8esp8VayzPtPi6Q27zYdfFYH.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-06-story",
+    "data": "2026-12-06",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Dono que faz de tudo um pouco. Formato de hoje: uma confissão em primeira pessoa de quem está postando.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Cá entre nós: admiramos quem fecha o caixa, responde cliente e ainda troca a lâmpada.",
+    "post": {
+      "frase": "Cá entre nós: admiramos quem fecha o caixa, responde cliente e ainda troca a lâmpada.",
+      "detalhe": "Mas também achamos que todo dono merece um tempinho só para pensar no próprio negócio."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-06-story-v1-1-LDbjuTK22Tv9hV2N5gPFKoip8f1fwt.jpg"
+    ],
+    "legenda": "",
     "status": "pendente"
   }
 ]
