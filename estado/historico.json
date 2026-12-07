@@ -2787,7 +2787,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-06-story-umbi-v1-1-3Kbty3fOYPjpr2GF5ZRdlNQEXN1YVJ.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2808,7 +2808,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-06-story-v1-1-nio4zA8esp8VayzPtPi6Q27zYdfFYH.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -2826,6 +2826,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-06-story-v1-1-LDbjuTK22Tv9hV2N5gPFKoip8f1fwt.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-07-story-umbi",
+    "data": "2026-12-07",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Indicações recebidas que se perdem antes do primeiro contato. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Conselho de graça: indicação não amadurece na gaveta igual banana. Liga no mesmo dia.",
+    "post": {
+      "frase": "Conselho de graça: indicação não amadurece na gaveta igual banana. Liga no mesmo dia.",
+      "detalhe": "Recebeu várias? Manda todas num áudio pra mim. Viram leads ligados a quem indicou, com um Confirmar só.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-07-story-umbi-v1-1-9Lj3UdWV7zs3OvNCD0cTpisOkH0KpD.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-07-story",
+    "data": "2026-12-07",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Fim de mês correndo atrás de proposta. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dia 5: 'esse mês eu fecho tudo com calma.' Dia 29: caçando assinatura na fila do pão.",
+    "post": {
+      "frase": "Dia 5: 'esse mês eu fecho tudo com calma.' Dia 29: caçando assinatura na fila do pão.",
+      "detalhe": "A maré do fim de mês sempre sobe mais rápido do que a gente rema. Respira, marujo, que dá porto.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-07-story-v1-1-AbnjIQyRVX5LB4jDNvOd9e4Ci7RDsx.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-07-story",
+    "data": "2026-12-07",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Cada pessoa da equipe atendendo clientes num celular diferente. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Fica a sugestão: o histórico do cliente deve ser da empresa, não do celular de alguém.",
+    "post": {
+      "frase": "Fica a sugestão: o histórico do cliente deve ser da empresa, não do celular de alguém.",
+      "detalhe": "Assim, quando alguém sai de férias ou deixa a equipe, a conversa continua de onde parou."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-07-story-v1-1-w8iPw6UuCUuCZIJy20O5ogk31tYEiL.jpg"
     ],
     "legenda": "",
     "status": "pendente"
