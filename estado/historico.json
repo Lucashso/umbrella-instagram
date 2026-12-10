@@ -2910,7 +2910,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-08-story-umbi-v1-1-z67lle7fQIZw1lGSXWlEgReUjTuYpJ.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -2950,6 +2950,111 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-08-story-v1-1-rRIXJiq8pBumIOHl74SLWq0K6qwATP.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-09-comeco-do-dia-dica",
+    "data": "2026-12-09",
+    "tema": "comeco-do-dia",
+    "etapa": "dica",
+    "versao": 1,
+    "frase": "Lista longa não é plano de dia. Prioridade se escolhe na noite anterior",
+    "post": {
+      "eyebrow": "Rotina do corretor",
+      "titulo": "Lista longa não é plano de dia.",
+      "destaque": "Prioridade se escolhe na noite anterior",
+      "legenda": "Muita tarefa anotada dá a sensação de controle. Mas, na hora de começar, tudo parece pedir atenção ao mesmo tempo.\n\nO que separa um dia produtivo de um dia apagando incêndio costuma ser uma decisão simples: o que vem primeiro.\n\nE essa decisão fica mais leve quando você não deixa para tomá-la com o telefone já tocando.\n\nNo carrossel, três ajustes práticos para organizar a manhã antes que ela te organize.\n\nQual deles você já faz? Conta aqui nos comentários.",
+      "hashtags": [
+        "#corretordeseguros",
+        "#segurodevida",
+        "#produtividade",
+        "#rotinadevendas"
+      ],
+      "passos": [
+        {
+          "titulo": "Feche o dia anterior",
+          "texto": "Antes de encerrar, anote as três coisas que precisam acontecer amanhã. Você acorda com o rumo já definido."
+        },
+        {
+          "titulo": "Retorno prometido vem antes",
+          "texto": "Se você disse ao cliente que ligaria hoje, isso entra no topo. Palavra cumprida pesa mais que contato novo."
+        },
+        {
+          "titulo": "Atraso ganha horário fixo",
+          "texto": "Reserve um bloco curto só para pendências. Assim elas não se espalham pelo dia nem roubam o tempo de vender."
+        }
+      ],
+      "rodape": "Salve para ler amanhã cedo"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-comeco-do-dia-dica-v1-1-Sxmz05zCdGoCNR8qWCegaAFbnO4aAk.jpg",
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-comeco-do-dia-dica-v1-2-DH8qhNgPzgSZ0e21CchzzGy4IvZGPG.jpg",
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-comeco-do-dia-dica-v1-3-3F3EuHqlcwqRlgpzy8ZhonJoUY21RF.jpg",
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-comeco-do-dia-dica-v1-4-52shCseZlh1x1FN3KbYu9Or4vfVYR4.jpg",
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-comeco-do-dia-dica-v1-5-i7q6AABKK0Tj3eFelEn2xOen42pInr.jpg"
+    ],
+    "legenda": "Muita tarefa anotada dá a sensação de controle. Mas, na hora de começar, tudo parece pedir atenção ao mesmo tempo.\n\nO que separa um dia produtivo de um dia apagando incêndio costuma ser uma decisão simples: o que vem primeiro.\n\nE essa decisão fica mais leve quando você não deixa para tomá-la com o telefone já tocando.\n\nNo carrossel, três ajustes práticos para organizar a manhã antes que ela te organize.\n\nQual deles você já faz? Conta aqui nos comentários.\n\n#corretordeseguros #segurodevida #produtividade #rotinadevendas",
+    "status": "pendente"
+  },
+  {
+    "id": "2026-12-09-story-umbi",
+    "data": "2026-12-09",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Digitar à mão os dados de apólice no sistema. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Levanta a mão quem já copiou cobertura por cobertura do PDF com o dedo na tela.",
+    "post": {
+      "frase": "Levanta a mão quem já copiou cobertura por cobertura do PDF com o dedo na tela.",
+      "detalhe": "Me manda o PDF da apólice que eu puxo os dados e só gravo depois do seu Confirmar. Seu dedo agradece.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-story-umbi-v1-1-y5MirjsF5hGgEZrDh8zVNLPwUhzzs6.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-09-story",
+    "data": "2026-12-09",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Café, trânsito e a primeira visita do dia. Formato de hoje: um conselho rápido de uma linha.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Bússola do dia: sai dez minutinhos antes e o café chega inteiro na primeira visita.",
+    "post": {
+      "frase": "Bússola do dia: sai dez minutinhos antes e o café chega inteiro na primeira visita.",
+      "detalhe": "Trânsito não negocia, e camisa manchada de café não ajuda ninguém a puxar conversa.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-09-story-v1-1-iq2ESD9mmihgkfUwY9BffADvxfx8du.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-09-story",
+    "data": "2026-12-09",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Orçamento enviado e cliente que some sem resposta. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Orçamento caprichado, dois tiques azuis e depois silêncio total. Quem aqui nunca?",
+    "post": {
+      "frase": "Orçamento caprichado, dois tiques azuis e depois silêncio total. Quem aqui nunca?",
+      "detalhe": "Às vezes o cliente só se distraiu. Um 'conseguiu dar uma olhada?' no dia seguinte não custa nada."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-09-story-v1-1-xu1RYOjj6NuuvyfIs9dawR4Ma1QfBK.jpg"
     ],
     "legenda": "",
     "status": "pendente"
