@@ -3016,7 +3016,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-09-story-umbi-v1-1-y5MirjsF5hGgEZrDh8zVNLPwUhzzs6.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3037,7 +3037,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-09-story-v1-1-iq2ESD9mmihgkfUwY9BffADvxfx8du.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3055,6 +3055,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-09-story-v1-1-xu1RYOjj6NuuvyfIs9dawR4Ma1QfBK.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-11-story-umbi",
+    "data": "2026-12-11",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Leads que esfriam porque ninguém viu que pararam. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Sem abrir o celular: quantos leads seus tão esperando resposta desde a semana passada?",
+    "post": {
+      "frase": "Sem abrir o celular: quantos leads seus tão esperando resposta desde a semana passada?",
+      "detalhe": "Se travou na conta, relaxa: me pergunta quais leads tão parados e eu mando a lista na hora.",
+      "pose": "pensando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-11-story-umbi-v1-1-r1rb9A7JPlOslocb8mlKKQxlHhos72.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-11-story",
+    "data": "2026-12-11",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Marcar reunião entre um compromisso e outro e esquecer de lançar. Formato de hoje: um \"quem nunca?\".",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Levanta o remo quem já marcou reunião no elevador e só lembrou no 'cheguei, cadê você?'",
+    "post": {
+      "frase": "Levanta o remo quem já marcou reunião no elevador e só lembrou no 'cheguei, cadê você?'",
+      "detalhe": "Da próxima, me manda um áudio ali mesmo: você confirma e o convite cai na sua agenda.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-11-story-v1-1-cy65w5c7ZAGeaLSLIDKv5jT287tlyx.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-11-story",
+    "data": "2026-12-11",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Recepção de academia ou studio ainda no papel e na planilha. Formato de hoje: uma pergunta para o seguidor responder de cabeça.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Desafio de cabeça: sem abrir a planilha, quantos alunos treinaram ontem no seu espaço?",
+    "post": {
+      "frase": "Desafio de cabeça: sem abrir a planilha, quantos alunos treinaram ontem no seu espaço?",
+      "detalhe": "Se precisou ir até a recepção conferir a folha, essa resposta já diz bastante coisa."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-11-story-v1-1-j7Wh4D0EOkgV9IQ9NmY3SuCIYlnI9i.jpg"
     ],
     "legenda": "",
     "status": "pendente"
