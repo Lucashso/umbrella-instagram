@@ -3077,7 +3077,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-11-story-umbi-v1-1-r1rb9A7JPlOslocb8mlKKQxlHhos72.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "leme",
@@ -3098,7 +3098,7 @@
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-11-story-v1-1-cy65w5c7ZAGeaLSLIDKv5jT287tlyx.jpg"
     ],
     "legenda": "",
-    "status": "pendente"
+    "status": "expirado"
   },
   {
     "conta": "lemehub",
@@ -3116,6 +3116,67 @@
     },
     "imagens": [
       "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-11-story-v1-1-j7Wh4D0EOkgV9IQ9NmY3SuCIYlnI9i.jpg"
+    ],
+    "legenda": "",
+    "status": "expirado"
+  },
+  {
+    "id": "2026-12-12-story-umbi",
+    "data": "2026-12-12",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Fim de mês correndo atrás de proposta. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Dia 1: 'mês tranquilo, sem correria'. Dia 30: caçando assinatura no estacionamento.",
+    "post": {
+      "frase": "Dia 1: 'mês tranquilo, sem correria'. Dia 30: caçando assinatura no estacionamento.",
+      "detalhe": "Todo mês eu acredito no seu dia 1. Todo mês o dia 30 me lembra que eu sou otimista demais.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/2026-12-12-story-umbi-v1-1-KE5AwKo7SjSowCid63s8W2tdRiInaG.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "leme",
+    "id": "leme-2026-12-12-story",
+    "data": "2026-12-12",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário de bom humor sobre a rotina do corretor. Assunto de hoje: Documentos de cliente espalhados pelo celular. Formato de hoje: uma observação engraçada sobre uma mania.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Cofre do corretor: a conversa com ele mesmo no WhatsApp, abarrotada de CNH de cliente.",
+    "post": {
+      "frase": "Cofre do corretor: a conversa com ele mesmo no WhatsApp, abarrotada de CNH de cliente.",
+      "detalhe": "Se quiser, me manda e pede pra anexar. Confirmou, o arquivo atraca na ficha do cliente.",
+      "pose": "falando"
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/leme-2026-12-12-story-v1-1-h16TSg1mfmrHUfshUhzQF43yQmMsXh.jpg"
+    ],
+    "legenda": "",
+    "status": "pendente"
+  },
+  {
+    "conta": "lemehub",
+    "id": "lemehub-2026-12-12-story",
+    "data": "2026-12-12",
+    "tipo": "story",
+    "diario": true,
+    "assunto": "Story diário leve e próximo. Assunto de hoje: Aquela tarefa que todo mundo acha que é do outro. Formato de hoje: expectativa contra realidade.",
+    "etapa": "story",
+    "versao": 1,
+    "frase": "Combinado na reunião: alguém liga para o fornecedor. Uma semana depois: alguém quem?",
+    "post": {
+      "frase": "Combinado na reunião: alguém liga para o fornecedor. Uma semana depois: alguém quem?",
+      "detalhe": "Tarefa sem nome ao lado costuma virar tarefa de ninguém. Vale sair da conversa com quem faz o quê."
+    },
+    "imagens": [
+      "https://ghkfpsl6dwges6z9.public.blob.vercel-storage.com/instagram/lemehub-2026-12-12-story-v1-1-Idtt7jVoTR4WaGimPwL0EVgCynEZGx.jpg"
     ],
     "legenda": "",
     "status": "pendente"
